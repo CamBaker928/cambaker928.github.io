@@ -1,0 +1,6 @@
+baseURL = 'https://cambaker928.github.io/'
+title = 'Cameron Baker'
+
+[params]
+  github = 'https://github.com/CamBaker928'
+  email = 'bakerc37@mymail.nku.edu'
